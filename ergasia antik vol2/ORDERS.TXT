@@ -1,0 +1,14 @@
+Dose Customer No   : 1222
+Dose Customer Name : miok
+Dose Customer Email: hgdf
+Dose Order No   : 12
+Dose Order Date: 12/12/2026
+
+Kwdikos    Perigrafi                 Posotita  Timi      Axia
+=======    ====================     ========  ======    ======
+    100        Karekla grafeiou       200    101.99  20398.00
+    200                 Grafeio        12    217.99  2615.88
+
+Synoliko poso agorwn: 23013.88
+Metaforika         : 0
+Synolo poso        : 23013.88
